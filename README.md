@@ -1,51 +1,76 @@
 <p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWRpNmJ1OG5nNG9hbjk0bjc2bG83OGo4NnQ5emk1Y2pkdHhlZDVqaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qUhkHknQPEpO3RZMeV/giphy.gif" style="width:250px;height:auto;"/>
-  <img src="HarjotThandi.jpg" alt="Harjot Thandi" style="width:250px;height:auto;margin: 0 15px;"/>
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWRpNmJ1OG5nNG9hbjk0bjc2bG83OGo4NnQ5emk1Y2pkdHhlZDVqaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qUhkHknQPEpO3RZMeV/giphy.gif" style="width:250px;height:auto;"/>
+  <img src="HarjotThandi.jpg" alt="Harjot Thandi" width="160" style="border-radius: 50%;" />
 </p>
 
+<h1 align="center">Harjot Thandi</h1>
 
-# 💫 About Me: 
-🧠 I’m currently working on<br>A Cyber Threat Intelligence Dashboard and multiple AI + UI/UX projects that integrate cloud, security, and front-end design.<br><br>🤝 I’m looking to collaborate on<br>Hackathons, AI/ML projects, or innovative startups in cybersecurity, automation, or community impact.<br><br>✋ I’m looking for help with<br>Advanced Azure DevSecOps practices, AI model deployment, and integrating design systems in React/Next.js.<br><br>🌱 I’m currently learning<br>Cloud security, offensive security (Kali Purple), and real-time data visualization with D3.js and Python APIs.<br><br>💬 Ask me about<br>System security automation, student government leadership, UI/UX optimization, or launching student-led tech communities.<br><br>⚡ Fun fact<br>I co-founded an AI club, led a startup, and placed top 3 in multiple government hackathons.
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://ca.linkedin.com/in/harjotthandi/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harjot.thandi.03@gmail.com) 
-
-## 📚 Tech Stack
-
-### 🖥️ Languages & Runtimes
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
-
-### ⚙️ Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%2320232A?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/React_Native-%2320232A?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next.js-%23000000?style=for-the-badge&logo=next.js&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-%23DD0031?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/Angular.js-%23E23237?style=for-the-badge&logo=angularjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-%2335495E?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![jQuery](https://img.shields.io/badge/jQuery-%230769AD?style=for-the-badge&logo=jquery&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink?style=for-the-badge&logo=sass&logoColor=white) ![Stylus](https://img.shields.io/badge/Stylus-%23ff6347?style=for-the-badge&logo=stylus&logoColor=white) ![Windicss](https://img.shields.io/badge/Windicss-48B0F1?style=for-the-badge&logo=windi-css&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-%23646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9?style=for-the-badge&logo=webpack&logoColor=black) ![Ant Design](https://img.shields.io/badge/Ant_Design-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix_UI-%23161616?style=for-the-badge&logo=radix-ui&logoColor=white) ![Context API](https://img.shields.io/badge/Context_API-000000?style=for-the-badge&logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-%23000000?style=for-the-badge&logo=three.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404D59?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/NestJS-%23E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-%23000000?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-%23092E20?style=for-the-badge&logo=django&logoColor=white) ![Rails](https://img.shields.io/badge/Rails-%23CC0000?style=for-the-badge&logo=rails&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-%236DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF?style=for-the-badge&logo=ionic&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B?style=for-the-badge&logo=flutter&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![TypeGraphQL](https://img.shields.io/badge/TypeGraphQL-%23C04392?style=for-the-badge&logo=graphql&logoColor=white) ![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9?style=for-the-badge&logo=wordpress&logoColor=white)
-
-### 📊 Data & AI/ML
-![Pandas](https://img.shields.io/badge/Pandas-%23150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-%23013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5?style=for-the-badge&logo=scipy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23FFFFFF?style=for-the-badge&logo=matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache_Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![OpenCV](https://img.shields.io/badge/OpenCV-%23FFFFFF?style=for-the-badge&logo=opencv&logoColor=white)
-
-### ☁️ Cloud & Hosting
-![AWS](https://img.shields.io/badge/AWS-%23FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-%230072C6?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-%234285F4?style=for-the-badge&logo=google-cloud&logoColor=white) ![OpenStack](https://img.shields.io/badge/OpenStack-%23F01742?style=for-the-badge&logo=openstack&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-%23000000?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Vercel](https://img.shields.io/badge/Vercel-%23000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7?style=for-the-badge&logo=render&logoColor=white) ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-%23039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-
-### 🚀 DevOps & CI/CD
-![Docker](https://img.shields.io/badge/Docker-%230db7ed?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-%23181717?style=for-the-badge&logo=gitlab&logoColor=white) ![CircleCI](https://img.shields.io/badge/CircleCI-%23161616?style=for-the-badge&logo=circleci&logoColor=white) ![ChipperCI](https://img.shields.io/badge/ChipperCI-1e394e?style=for-the-badge&logo=chipperci&logoColor=white) ![CloudBees](https://img.shields.io/badge/CloudBees-1997B5?style=for-the-badge&logo=cloudbees&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-%235835CC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-%23050505?style=for-the-badge&logo=ansible&logoColor=white) ![Packer](https://img.shields.io/badge/Packer-%23E7EEF0?style=for-the-badge&logo=packer&logoColor=%2302A8EF) ![CodeCov](https://img.shields.io/badge/CodeCov-%23FF0077?style=for-the-badge&logo=codecov&logoColor=white)
-
-### 🔧 Tools & Monitoring & Security
-![Git](https://img.shields.io/badge/Git-%23F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white) ![Forgejo](https://img.shields.io/badge/Forgejo-%23FB923C?style=for-the-badge&logo=forgejo&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837?style=for-the-badge&logo=npm&logoColor=white) ![Yarn](https://img.shields.io/badge/Yarn-%232C8EBB?style=for-the-badge&logo=yarn&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7?style=for-the-badge&logo=trello&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-%230A0FFF?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-%23172BF4?style=for-the-badge&logo=confluence&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-%23049FD9?style=for-the-badge&logo=cisco&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-%23632CA6?style=for-the-badge&logo=datadog&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-%23000000?style=for-the-badge&logo=splunk&logoColor=white) ![Wireguard](https://img.shields.io/badge/Wireguard-%2388171A?style=for-the-badge&logo=wireguard&logoColor=white) ![TOR](https://img.shields.io/badge/TOR-%237E4798?style=for-the-badge&logo=tor-project&logoColor=white) ![Bitwarden](https://img.shields.io/badge/Bitwarden-%23175DDC?style=for-the-badge&logo=bitwarden&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-
-## 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harjot1711&theme=vue&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Harjot1711&theme=vue&hide_border=false" alt="Streak Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harjot1711&theme=vue&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages">
+  <strong>Full-Stack Developer · Cloud Security &amp; Applied AI Builder · Founder</strong><br/>
+  Greater Toronto Area, Ontario, Canada · Honours BSc Computer Science, York University (Lassonde School of Engineering)
+</p>
+
+<p align="center">
+  <a href="https://harjot-2026-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-harjot--2026--website.vercel.app-111827?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/harjotthandi"><img src="https://img.shields.io/badge/LinkedIn-harjotthandi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://huggingface.co/HarjotThandi"><img src="https://img.shields.io/badge/Hugging_Face-HarjotThandi-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="https://www.credly.com/users/harjot-thandi"><img src="https://img.shields.io/badge/Credly-Skills_Wallet-FF6B00?style=for-the-badge" alt="Credly" /></a>
+  <a href="mailto:Harjot.thandi.03@gmail.com"><img src="https://img.shields.io/badge/Email-Harjot.thandi.03%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+### About
+
+I build product-minded software spanning **full-stack engineering**, **cloud security operations**, **applied AI/OCR workflows**, **data analytics**, and **human-computer interaction**.
+
+- **Government & Security:** Ontario Public Service experience across Ministry of Transportation (Azure, KQL, Qualys, Splunk) and Ministry of Public and Business Service Delivery (SQL/Oracle data pipelines, Django internal apps, TPON Tier 2 support).
+- **Analytics & Industry:** Manufacturing Systems Analyst co-op at FGF Brands (Power BI, MES, Azure DevOps, automated reporting).
+- **Startups & Community:** Founder of **Taxly** (AI tax document automation) and **Cultural Compass** (Flutter + Firebase community events app); Developer at **York University Blueprint** (Black Creek Community Farm platform); Co-Founder of **York University AI Club**; HCI Research Assistant with Prof. Kiemute Oyibo.
+
+---
+
+### Featured Projects & Live Demos
+
+| Project | Domain | Stack | Links |
+| --- | --- | --- | --- |
+| **Interactive Portfolio (2026)** | Creative Engineering · 3D · CV | Next.js, TypeScript, Three.js, Rapier, MediaPipe | [Live Site](https://harjot-2026-website.vercel.app/) · [Hand Lab](https://harjot-2026-website.vercel.app/hands) · [Harbour 3D](https://harjot-2026-website.vercel.app/explore) · [Cyber Lab](https://harjot-2026-website.vercel.app/cyber-lab) |
+| **NeuroGem AI & UI Audit Lab** | Applied AI · UI/UX | React, TypeScript, Transformers.js, CLIP, Gemini | [Live HF Space](https://huggingface.co/spaces/HarjotThandi/neurogem-ui-audit) · [Source](https://github.com/Harjot1711/AI-UI-UX-Analyzer) |
+| **ScoutEdge** | Hackathon · Analytics | Next.js 15, FastAPI, TypeScript, Python | [Source](https://github.com/Harjot1711/scoutedge) · [Demo Video](https://youtu.be/Fm7q6Hs0kwU) |
+| **Sound Guardian** | Accessibility · Edge ML | Expo, React Native Web, TensorFlow.js, Web Audio | [Live Demo](https://stately-flan-0c48e8.netlify.app/) · [Source](https://github.com/Harjot1711/Smart-Sound-Alert) · [Video](https://youtu.be/JLx8EOsm0PQ) |
+| **Canadian Health Connect** | Full-Stack · Digital Health | React, TypeScript, Supabase, Capacitor | [Preview App](https://canadian-health-connect.vercel.app) _(source private)_ |
+| **EECS-4461 Bot Hype Simulation** | Data Science · Simulation | Python, Solara, Jupyter Notebook | [Source & Notebook](https://github.com/Harjot1711/EECS-4461-Group6) · [Release](https://github.com/Harjot1711/EECS-4461-Group6/releases/tag/DEL3D-Release) |
+| **Cultural Compass** | Startup · Mobile App | Flutter, Dart, Firebase, Figma | [Case Study](https://harjot-2026-website.vercel.app/work/cultural-compass-community-events-app) · [Overview](https://cultural-compass-ulba.b12sites.com/index) |
+| **Taxly** | Startup · AI Document Ops | React, TypeScript, Supabase, PostgreSQL, OCR/NLP | [Case Study](https://harjot-2026-website.vercel.app/work/taxly-ai-tax-automation-platform) _(demo updates in progress)_ |
+
+---
+
+### Core Stack
+
+- **Languages:** Python · TypeScript · JavaScript · Java · SQL · C++ · Go · Bash · Dart · PowerShell · HTML/CSS
+- **Frameworks & Data:** React · Next.js · Django · Flask · FastAPI · Node.js · Flutter · Three.js · PostgreSQL · Supabase · Firebase · Oracle · SQLite · MongoDB
+- **Cloud, Security & DevOps:** Microsoft Azure · Azure DevOps · KQL · Qualys · Splunk · Wireshark · OWASP ZAP · Docker · Git · GitHub Actions
+- **AI, Analytics & Design:** TensorFlow.js · MediaPipe · Transformers.js · spaCy · Power BI · Recharts · Figma · Canva · Miro · Blender
+
+---
+
+### Around the Web
+
+- **Design:** [Behance](https://www.behance.net/thandi_kingz) · [RESONANCE Figma Case Study](https://www.figma.com/design/mUGFkVHNK6rstD9B7oA2Bs?node-id=14-191)
+- **Writing & Hackathons:** [DEV](https://dev.to/harjotthandi) · [Medium](https://medium.com/@harjot.thandi.03) · [Hashnode](https://hashnode.com/@harjotthandi) · [Devpost](https://devpost.com/harjot-thandi-03)
+- **AI, Data & Security:** [Hugging Face](https://huggingface.co/HarjotThandi) · [Kaggle](https://www.kaggle.com/harjotthandi) · [TryHackMe](https://tryhackme.com/p/harjot.thandi.03) · [Hack The Box](https://app.hackthebox.com/users/4340330)
+- **Developer & Research:** [Stack Overflow](https://stackoverflow.com/users/15350708/harjot-thandi) · [HackerRank](https://www.hackerrank.com/profile/harjot_thandi_03) · [Docker Hub](https://hub.docker.com/u/harjotthandi) · [Product Hunt](https://www.producthunt.com/@harjotthandi) · [ORCID](https://orcid.org/0009-0005-9975-2687)
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Harjot1711&theme=github_dark&hide_border=true&include_all_commits=true" alt="Harjot Thandi GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harjot1711&theme=github_dark&hide_border=true&layout=compact" alt="Top Languages" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harjot1711/Harjot1711/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harjot1711/Harjot1711/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Harjot1711/Harjot1711/output/github-snake.svg" />
 </picture>
-
-### ✍️  Quote Of The Day
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote">
-</p>
